@@ -5,8 +5,10 @@ Welcome to the yii- wiki!
 但是试图创建一个模块能够在任何地方引用，且资源独立并能够避免命名冲突 。
 你如何保证你的文件名不会与一些零散的应用程序的尝试使用相同名称的文件冲突，对于js,images,css也一样。
 通过CAssetManager，Yii::app()->assetManager能够自动的将私有资源publish到公共目录下webroot/assets
+===
+protected->components->Controller.php(setFlash)
+===
 
-protected->components->Controller.php(**setFlash**)
 见过的所有的MVC(Rails, TP, CakePHP)中， Flash这个东西都是放于SESSION中的， Yii也不例外。Yii里面的Flash由CWebUser管理, 也就是当前用户的唯一标示管理对象Yii::app()->user
 
 设置消息方式：
