@@ -43,3 +43,45 @@ array (
 ),
 ...
 )
+
+******die()****** 函数输出一条消息，并退出当前脚本。
+该函数是 exit() 函数的别名。
+
+
+****headers_sent()**** 函数检查 HTTP 标头是否已被发送以及在哪里被发送。
+如果报头已发送，则返回 true，否则返回 false。
+
+
+
+php中的****ini_set****函数是php自带的用来修改设置php.ini配置文件的函数,用这个函数很方便,不用去手动修改php.ini文件,有时候我们也没有权限去修改php.ini文件,这时就用这个函数。
+语法：ini_set("选项","值");该函数用时最好放到php的脚本最头部
+比如：ini_set("max_execution_time", "180");//设置php的脚本超时时间为180秒
+具体php选项可参考phpinfo文件的 Configuration PHP Core 部分
+****ini_get****正好和ini_set相反,用来取php.ini文件里的环境变量的值.
+语法：string ini_get (string varname );返回选项的值，如果选项的值为布尔型则返回为0或1
+比如：echo ini_get('max_execution_time');//输出 30
+如果想获取整个php.ini里的变量值,我们可以用ini_get的加强函数 ini_get_all()它以数组的形式返回整个php的环境变量
+
+php.ini，是web服务器php环境的核心的配置文件
+http://www.webkaka.com/tutorial/php/2015/021150/  zlib.output_compression比ob_gzhandler效率高
+
+
+$_SERVER是预定义服务器变量的一种，所有$_SERVER开头的都是预定义服务变量
+
+strtolower() 函数把字符串转换为小写。
+lcfirst() - 把字符串中的首字符转换为小写
+strtoupper() - 把字符串转换为大写
+ucfirst() - 把字符串中的首字符转换为大写
+ucwords() - 把字符串中每个单词的首字符转换为大写
+ob_clean — 清空（擦掉）输出缓冲区
+ob_flush() - 冲刷出（送出）输出缓冲区中的内容
+ob_end_flush() - 冲刷出（送出）输出缓冲区内容并关闭缓冲
+ob_end_clean() - 清空（擦除）缓冲区并关闭输出缓冲
+
+readfile() 函数输出一个文件。
+该函数读入一个文件并写入到输出缓冲。
+若成功，则返回从文件中读入的字节数。若失败，则返回 false。您可以通过 @readfile() 形式调用该函数，来隐藏错误信息。
+
+
+main.php文件为主配置文件，其功能及配置内容：http://www.yiibai.com/baike/10132/
+
